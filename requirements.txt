@@ -1,0 +1,5 @@
+gradio
+httpx
+langchain-openai
+langchain-core
+langgraph
